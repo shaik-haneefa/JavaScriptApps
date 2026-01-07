@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Prime or Not Prime</h2>
+
+<script>
+    var num = 7;
+    var isprime = true;
+
+    if (num <= 1) {
+        isprime = false;
+    } else {
+        for (var i = 2; i < num; i++) {
+            if (num % i == 0) {
+                isprime = false;
+                break;
+            }
+        }
+    }
+
+    if (isprime) {
+        document.write("Prime");
+    } else {
+        document.write("Not Prime");
+    }
+</script>
+
+</body>
+</html>

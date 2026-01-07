@@ -1,0 +1,26 @@
+var a = 1001;
+console.log(typeof(a));
+var b = 9856432198;
+console.log(typeof(b));
+var c=8743.782;
+console.log(typeof(c));
+var d ="Banana";
+console.log(typeof(d));
+var c_emp=true;
+console.log(typeof(c_temp));
+var pf;
+console.log(pf);
+var esi=null;
+console.log(typeof(esi));
+var desg=["developer","hr","manager"];
+console.log(typeof(desg));
+var customer_info={cid:2001,c_name:"rahul",c_Add:"guntur"};
+console.log(typeof(customer_info));
+//advanced dattypes
+var tcs_trunover=BigInt(87543434997659);
+console.log(typeof(tcs_turnover));
+var p_name=Symbol("samsung");
+console.log(typeof(p_name));
+var p_name1=Symbol("samsung");
+console.log(typeof(p_name1));
+console.log(typeof(p_name==p_name1));

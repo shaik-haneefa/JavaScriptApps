@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup Form</title>
+</head>
+<body>
+
+<h2 style="color:red; text-align:center;">Please signup here!!!</h2>
+
+<form id="signup1Form" enctype="multipart/form-data">
+
+<table border="1" align="center" cellpadding="8" cellspacing="0">
+
+<tr>
+<td>Enter UserName:</td>
+<td><input type="text" id="username" required></td>
+</tr>
+
+<tr>
+<td>Enter Password:</td>
+<td><input type="password" id="password" required></td>
+</tr>
+
+<tr>
+<td>Confirm Password:</td>
+<td><input type="password" id="confirmPassword" required></td>
+</tr>
+
+<tr>
+<td>Select Gender:</td>
+<td>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+</td>
+</tr>
+
+<tr>
+<td>Enter Mobile Number</td>
+<td><input type="text" id="mobile" maxlength="10"></td>
+</tr>
+
+<tr>
+<td>Enter DOB:</td>
+<td><input type="date" id="dob"></td>
+</tr>
+
+<tr>
+<td>Enter Address:</td>
+<td><textarea id="address" rows="5" cols="40"></textarea></td>
+</tr>
+
+<tr>
+<td>Select Qualification:</td>
+<td>
+<select id="qualification">
+<option value="">Select</option>
+<option>B.Tech</option>
+<option>M.Tech</option>
+<option>Degree</option>
+<option>Diploma</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Choose your Skills:</td>
+<td>
+<select id="skills" multiple size="4">
+<option>Java</option>
+<option>HTML5</option>
+<option>CSS3</option>
+<option>JavaScript</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Preferred Shift:</td>
+<td>
+<input type="radio" name="shift" value="Day"> Day Shift
+<input type="radio" name="shift" value="Night"> Night Shift
+<input type="radio" name="shift" value="Both"> Day/Night Shift
+</td>
+</tr>
+
+<tr>
+<td>Upload your Resume:</td>
+<td><input type="file" id="resume"></td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<button type="button" onclick="submitForm()">Register</button>
+<button type="reset">Reset</button>
+</td>
+</tr>
+
+</table>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
